@@ -6,11 +6,9 @@ Some of the game-modes were inspired from [CaryKH](https://www.htwins.net/minesw
 
 ## General Tips
 
-If a tile has the same amount of unrevealed tiles as its mine-count number, then all of the unrevealed tiles are mines. Chording will flag all the tiles automatically for you in this case.
+### Mine-count equaling the number of unrevealed tiles
 
-### Reducing
-
-Sometimes the mine count on a tile may be higher since 
+If a tile has the same amount of unrevealed tiles as its mine-count number, then all of the unrevealed tiles are mines. Chording will flag all the tiles automatically for you in this case. 
 
 ## 0. Classic Mine-Sweeper
 
