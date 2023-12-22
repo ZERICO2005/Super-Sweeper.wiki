@@ -35,7 +35,7 @@ In the Windows search bar, type `Edit the system environment variables`. Then cl
 Now that everything _should_ be set up, we can use Git Bash to clone ABS-Fractal-Explorer from GitHub.
 
 ## 4. Dear Imgui Setup
-(Super Sweeper 0.80.1 doesn't use Imgui, so you may skip this step. Future versions might use it later on.)
+(Super Sweeper 0.80.1 doesn't use Imgui, so you may skip this step. Future versions might use it later on)
 
 To compile, you may need a few to all of the following files in `./imgui`. The files can be obtained from the Dear Imgui GitHub repository https://github.com/ocornut/imgui. Additionally, changing `<SDL.h>` to `<SDL2/SDL.h>` could help if things are not working correctly.
 * imconfig.h
