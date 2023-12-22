@@ -1,4 +1,4 @@
-# Search Pattern Theory:
+# Search Pattern Theory
 
 Super-Sweeper doesn't have certain game-modes because they split the game into multiple independent boards. You can see this play out in the "Diagonal" game-mode.
 
