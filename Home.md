@@ -1,6 +1,6 @@
 # Super-Sweeper Wiki
 
-Welcome to the Super-Sweeper Wiki
+Welcome to the Super-Sweeper Wiki.
 
 Pages:
 * [How to Compile](https://github.com/ZERICO2005/Super-Sweeper/wiki/How-to-Compile)
